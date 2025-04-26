@@ -1,11 +1,11 @@
-## **Where to Start**
+# **Where to Start**
 
 ### **Direct Independent Study (DIS)**
 If you are interested in research and are an undergraduate student, DIS is a great start! It helps you gain hands-on experience while learning more about your interest. You get to work with sensors, data collection, analysis, and coding. Some ways to get involved are through classes that interest you. Talk to your professor early on in the semester (ideally before or during the Fall semester before registration) and see if they have any ongoing research and are looking for DIS students. You will have guidance from mentors like your professor or graduate students. 
 ### **Master's Student (MS)**
 Graduate students often help contribute to ongoing research. 
 
-## **How I Got Started**
+# **How I Got Started**
 
 I first learned about the Directed Independent Study (DIS) program during a lab tour for my freshman biology class. It seemed like a great opportunity to begin getting involved in research and to start figuring out what direction I might want to take after graduation. At the time, I was taking introductory courses and hadn’t yet built close relationships with my professors, so I made it a goal for the fall of my sophomore year to change that. 
 
