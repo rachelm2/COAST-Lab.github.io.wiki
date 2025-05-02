@@ -1,9 +1,9 @@
-## **Lab Member's**
+# **Lab Member's**
 Come meet the team! The COAST Lab is home to a diverse group of passionate students, researchers, and collaborators dedicated to ocean and environmental science. Below is an introduction to our current team members and their unique contributions to the lab's mission.
 
 Here’s a quick overview of our current team members:
 
-### **Faculty**
+## **Faculty**
 
 **Dr. Phil Bresnahan**
 
@@ -11,7 +11,7 @@ _Lab Director, Assistant Professor, UNCW Department of Earth and Ocean Sciences_
 
 Dr. Bresnahan leads the COAST Lab with a mission to protect and understand coastal environments through innovative environmental sensor development and public engagement. His work bridges environmental engineering and chemical oceanography, focusing on sensor networks, biogeochemical processes, and translating research into community focused action. He's an avid surfer, coder, and environmental advocate.
 
-### **Graduate Students**
+## **Graduate Students**
 
 **Diego Morales**
 
@@ -37,7 +37,7 @@ _COAST Lab Volunteer, Marine Science M.S. Graduate_
 
 Adam holds an M.S. in Marine Science from UNCW, with research in biogeochemistry of the Cape Fear River. He now volunteers in the lab, focusing on low-cost sensor development and preparing for Ph.D. work. [See project](https://github.com/COAST-Lab/Open-Water-Level/tree/main)
 
-### **Undergraduate Students**
+## **Undergraduate Students**
 
 **Rachel McCombs**
 
