@@ -5,7 +5,7 @@ Here’s a quick overview of our current team members:
 
 ## **Faculty**
 
-**Dr. Phil Bresnahan**
+### **Dr. Phil Bresnahan**
 
 _Lab Director, Assistant Professor, UNCW Department of Earth and Ocean Sciences_
 
@@ -13,25 +13,25 @@ Dr. Bresnahan leads the COAST Lab with a mission to protect and understand coast
 
 ## **Graduate Students**
 
-**Diego Morales**
+### **Diego Morales**
 
 _Marine Science M.S. Student (Started Spring 2025)_
 
 Diego brings a background in autonomous marine technology and coastal systems. At the COAST Lab, he is leading development on a low-cost multiparameter water quality sensor and coordinating the Participatory Ocean Color Network (POCN) for community-based water color data collection.
 
-**Bentley Settin**
+### **Bentley Settin**
 
 _M.S. Marine Science Student_
 
 Bentley is focused on coastal resiliency, particularly flood monitoring and community engagement. A former UNCW student-athlete, she is passionate about using technology and outreach to support real-world solutions. Bentley leads work on the [Open-Water-Level](https://github.com/COAST-Lab/Open-Water-Level) sensor project.
 
-**Stephen Lail**
+### **Stephen Lail**
 
 _Marine Science M.S. Student_
 
 Stephen has a background in geology and geochemistry and is now studying CO2 and related biogeochemical cycles in coastal systems. He brings experience from field research on coastal weathering and enhanced carbon sequestration.
 
-**Adam Lucas**
+### **Adam Lucas**
 
 _COAST Lab Volunteer, Marine Science M.S. Graduate_
 
@@ -39,13 +39,13 @@ Adam holds an M.S. in Marine Science from UNCW, with research in biogeochemistry
 
 ## **Undergraduate Students**
 
-**Rachel McCombs**
+### **Rachel McCombs**
 
 _Sophomore, Oceanography Major, Environmental Science Minor_
 
 Rachel is exploring chemical oceanography through DIS and contributing to documentation and community outreach. She has been working with Bentley to help develop low-cost water level sensors. Some of her other interests include taking her paddleboard out, fishing, camping, and hiking. 
 
-**Grace Lower**
+### **Grace Lower**
 
 _Rising Senior, UNC Chapel Hill – Environmental Health Science_
 
