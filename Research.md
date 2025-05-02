@@ -1,7 +1,7 @@
 # **COAST Labs Research Projects**
 
 Welcome to an overview of research projects conducted in the COAST Lab!
-Our work spans environmental monitoring, citizen science, remote sensing, and sensor development, strongly emphasizing creating low-cost, accessible tools for coastal and ocean science.
+Our work spans environmental monitoring, citizen science, remote sensing, and sensor development. There is a strong emphasis on creating low-cost, accessible tools for coastal and ocean science.
 
 I've included below some summaries of ongoing and past projects.
 
