@@ -1,1 +1,0 @@
-You can learn more about our lab here at the COAST Lab page! https://coast-lab.org/
