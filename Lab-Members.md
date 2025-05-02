@@ -1,4 +1,4 @@
-# **Lab Member's**
+# **COAST Lab Team**
 Come meet the team! The COAST Lab is home to a diverse group of passionate students, researchers, and collaborators dedicated to ocean and environmental science. Below is an introduction to our current team members and their unique contributions to the lab's mission.
 
 Here’s a quick overview of our current team members:
@@ -41,13 +41,13 @@ Adam holds an M.S. in Marine Science from UNCW, with research in biogeochemistry
 
 ### **Rachel McCombs**
 
-_Sophomore, Oceanography Major, Environmental Science Minor_
+_Rising Junior, Oceanography Major, Environmental Science Minor_
 
 Rachel is exploring chemical oceanography through DIS and contributing to documentation and community outreach. She has been working with Bentley to help develop low-cost water level sensors. Some of her other interests include taking her paddleboard out, fishing, camping, and hiking. 
 
 ### **Grace Lower**
 
-_Rising Senior, UNC Chapel Hill – Environmental Health Science_
+_Senior, UNC Chapel Hill – Environmental Health Science_
 
 Grace is contributing to the development of low-cost water quality sensors. She’s interested in the intersection of public health and ocean science and brings a strong background in dance, fitness, and leadership from UNC’s campus and beyond.
 
