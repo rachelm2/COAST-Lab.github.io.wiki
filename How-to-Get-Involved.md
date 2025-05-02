@@ -3,7 +3,7 @@
 ### **Direct Independent Study (DIS)**
 If you are interested in research and are an undergraduate student, DIS is a great start! It helps you gain hands-on experience while learning more about your interest. You get to work with sensors, data collection, analysis, and coding. Some ways to get involved are through classes that interest you. Talk to your professor early on in the semester (ideally before or during the Fall semester before registration) and see if they have any ongoing research and are looking for DIS students. You will have guidance from mentors like your professor or graduate students. 
 ### **Master's Student (MS)**
-Graduate students often help contribute to ongoing research. 
+Graduate students often help contribute to ongoing research. You can do this too by just reaching out and asking questions!
 
 # **How I Got Started**
 
