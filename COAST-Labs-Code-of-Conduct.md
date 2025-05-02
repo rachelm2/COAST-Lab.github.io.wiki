@@ -27,6 +27,6 @@ The following behaviors are not allowed in any lab setting (in person or online)
 
 * Any conduct that would be inappropriate in a professional setting
 
-Lab maintainers are responsible for enforcing these guidelines. Instances of abusive, harassing, or otherwise unacceptable behavior may be reported through official UNCW channels, such as https://uncw.edu/about/university-administration/student-affairs/departments/dean-students/reporting-harassment, and by contacting Phil directly as needed.
+Lab maintainers are responsible for enforcing these guidelines. Instances of abusive, harassing, or otherwise unacceptable behavior may be reported through official UNCW channels, such as https://uncw.edu/about/university-administration/student-affairs/departments/dean-students/reporting-harassment, and by contacting Phil directly as needed. https://coast-lab.org/professorBresnahan/
 
 You can find more about our Code of Conduct here at the COAST Lab Webpage: https://coast-lab.org/codeOfConduct/
