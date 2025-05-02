@@ -1,1 +1,1 @@
-You can learn more about our lab members, past and present, here on our COAST Lab page! https://coast-lab.org/lab-members/
+You can learn more about our lab here at the COAST Lab page! https://coast-lab.org/
