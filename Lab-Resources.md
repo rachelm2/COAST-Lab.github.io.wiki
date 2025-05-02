@@ -50,3 +50,6 @@ Rachel is exploring chemical oceanography through DIS and contributing to docume
 _Rising Senior, UNC Chapel Hill – Environmental Health Science_
 
 Grace is contributing to the development of low-cost water quality sensors. She’s interested in the intersection of public health and ocean science and brings a strong background in dance, fitness, and leadership from UNC’s campus and beyond.
+
+
+You can learn more about our lab members, past and present, on our webpage linked here! https://coast-lab.org/lab-members/
